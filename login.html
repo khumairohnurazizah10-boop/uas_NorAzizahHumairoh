@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Pengguna - AZ Luxe Beauty | Salon Kecantikan Premium</title>
+    <meta name="description" content="Masuk ke portal reservasi online AZ Luxe Beauty untuk mengelola pemesanan perawatan salon kecantikan Anda secara mandiri.">
+    <meta name="author" content="Nor Azizah Humairoh">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header & Navigasi -->
+    <header id="mainHeader">
+        <div class="header-container">
+            <a href="index.html" class="logo-link">
+                <img src="assets\Logoku.jpeg" alt="AZ Luxe Beauty Logo" class="logo-img" onerror="this.src='assets\Logoku.jpeg'">
+                <div class="logo-text">AZ Luxe <span>Beauty</span></div>
+            </a>
+            
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="transaksi.html">Transaksi</a></li>
+                    <li><a href="profil.html">Profil</a></li>
+                    <li><a href="login.html" class="nav-btn">Login</a></li>
+                </ul>
+            </nav>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu Navigasi">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content (Login Area) -->
+    <main>
+        <div class="login-wrapper">
+            <div class="login-card">
+                <div class="login-header">
+                    <img src="assets\Logoku.jpeg" alt="AZ Luxe Beauty Logo" class="login-logo" onerror="this.src='https://placehold.co/100x100/121212/D4AF37?text=AZ+Luxe'">
+                    <h1 class="login-title">Sign In</h1>
+                    <p class="login-subtitle">Masuk ke portal reservasi AZ Luxe Beauty</p>
+                </div>
+
+                <!-- Form Login -->
+                <form id="loginForm" novalidate>
+                    <!-- Group Username -->
+                    <div class="form-group">
+                        <label for="username">Username atau Email *</label>
+                        <input type="text" id="username" placeholder="Masukkan admin atau email Anda" autocomplete="username" required>
+                        <span class="error-msg">Username/Email wajib diisi!</span>
+                    </div>
+
+                    <!-- Group Password -->
+                    <div class="form-group">
+                        <label for="password">Password *</label>
+                        <input type="password" id="password" placeholder="Masukkan password Anda" autocomplete="current-password" required>
+                        <span class="error-msg">Password wajib diisi!</span>
+                    </div>
+
+                    <!-- Info kredensial pengujian -->
+                    <div style="text-align: left; background-color: #FAF9F6; padding: 0.8rem; border-radius: 4px; border: 1px solid var(--border-color); margin: 1rem 0; font-size: 0.8rem; color: var(--text-muted);">
+                        <strong>Akun Uji Coba:</strong><br>
+                        Username: <code>admin</code><br>
+                        Password: <code>admin123</code>
+                    </div>
+
+                    <!-- Tombol Login -->
+                    <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem; padding: 0.9rem;">Masuk Aplikasi</button>
+                </form>
+                
+                <div style="margin-top: 1.5rem; font-size: 0.85rem;">
+                    Belum punya akun? <a href="transaksi.html" style="color: var(--primary-color); text-decoration: underline; font-weight: 600;">Booking Tanpa Akun</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col footer-about">
+                <h4>AZ Luxe Beauty</h4>
+                <p>Salon kecantikan premium yang menghadirkan perpaduan kenyamanan, kemewahan, dan hasil perawatan terbaik demi kecantikan alami Anda.</p>
+                <p>&copy; 251011750102-NorAzizahHumairoh.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Navigasi Cepat</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="transaksi.html">Booking Transaksi</a></li>
+                    <li><a href="profil.html">Profil &amp; Kontak</a></li>
+                    <li><a href="login.html">Login Pengguna</a></li>
+                </ul>
+            </div>
+            <div class="footer-col footer-contact">
+                <h4>Lokasi &amp; Kontak</h4>
+                <p><strong>Alamat:</strong> Jl. Raya Luxe Boulevard No. 45, Tangerang Selatan</p>
+                <p><strong>Telepon:</strong> +62 21 8888 9999</p>
+                <p><strong>WhatsApp:</strong> +62 812 3456 7890</p>
+                <p><strong>Jam Buka:</strong> 09.00 - 21.00 WIB (Setiap Hari)</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div>
+               UAS Pemrograman Web I &bull; Program Studi Sistem Informasi S-1 &bull; Universitas Pamulang
+            </div>
+            <div class="footer-bottom-links">
+                <a href="#">Kebijakan Privasi</a>
+                <a href="#">Syarat &amp; Ketentuan</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

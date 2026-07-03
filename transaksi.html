@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transaksi Booking - AZ Luxe Beauty | Salon Kecantikan Premium</title>
+    <meta name="description" content="Halaman transaksi reservasi perawatan kecantikan di AZ Luxe Beauty. Lakukan booking layanan rambut, kuku, spa, dan makeup secara online secara mudah dan cepat.">
+    <meta name="author" content="Nor Azizah Humairoh">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header & Navigasi -->
+    <header id="mainHeader">
+        <div class="header-container">
+            <a href="index.html" class="logo-link">
+                <img src="c:\Users\admin\OneDrive\Documents\pemrograman web 1 C\UAS_NORAZIZAHHUMAIROH\uas_NorAzizahHumairoh\assets\Logoku.jpeg" alt="AZ Luxe Beauty Logo" class="logo-img" onerror="this.src='https://placehold.co/100x100/121212/D4AF37?text=AZ+Luxe'">
+                <div class="logo-text">AZ Luxe <span>Beauty</span></div>
+            </a>
+            
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="transaksi.html" class="active">Transaksi</a></li>
+                    <li><a href="profil.html">Profil</a></li>
+                    <li><a href="login.html" class="nav-btn">Login</a></li>
+                </ul>
+            </nav>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu Navigasi">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <section class="section-header">
+            <span class="section-subtitle">Reservasi Online</span>
+            <h1 class="section-title">Formulir Booking Perawatan</h1>
+            <p style="color: var(--text-muted); max-width: 600px; margin: 0.5rem auto 1.5rem auto; text-align: center;">
+                Lengkapi formulir di bawah ini untuk mengamankan slot perawatan Anda. Ingin melihat reservasi aktif Anda? 
+                <!-- Link daftar transaksi mengarahkan ke bagian tabel di bawah (Daftar Transaksi) -->
+                <a href="#daftarTransaksiSection" style="color: var(--primary-color); font-weight: 600; text-decoration: underline;">Lihat Daftar Transaksi</a>
+            </p>
+        </section>
+
+        <!-- Formulir Input Transaksi (Indikator 7) -->
+        <div class="form-card">
+            <form id="bookingForm" novalidate>
+                <div class="form-grid">
+                    <!-- Input Nama Pelanggan (Text) -->
+                    <div class="form-group">
+                        <label for="customerName">Nama Lengkap Pelanggan *</label>
+                        <input type="text" id="customerName" placeholder="Masukkan nama lengkap Anda" required>
+                        <span class="error-msg">Nama lengkap wajib diisi!</span>
+                    </div>
+
+                    <!-- Input Nomor Telepon (Tel) -->
+                    <div class="form-group">
+                        <label for="customerPhone">Nomor WhatsApp *</label>
+                        <input type="tel" id="customerPhone" placeholder="Contoh: 081234567890" required>
+                        <span class="error-msg">Nomor telepon wajib diisi!</span>
+                    </div>
+
+                    <!-- Input Kategori Layanan (Select/Option) -->
+                    <div class="form-group">
+                        <label for="serviceCategory">Kategori Layanan *</label>
+                        <select id="serviceCategory" required>
+                            <option value="">-- Pilih Kategori --</option>
+                            <option value="Hair">Hair Care (Rambut)</option>
+                            <option value="Nails">Nails Art (Kuku)</option>
+                            <option value="Spa">Spa &amp; Body (Pijat &amp; Wajah)</option>
+                            <option value="Makeup">Makeup Artist (Rias Wajah)</option>
+                        </select>
+                        <span class="error-msg">Silakan pilih kategori layanan!</span>
+                    </div>
+
+                    <!-- Input Nama Layanan (Select/Option, terisi dinamis) -->
+                    <div class="form-group">
+                        <label for="serviceName">Layanan Spesifik *</label>
+                        <select id="serviceName" required>
+                            <option value="">-- Pilih Layanan --</option>
+                        </select>
+                        <span class="error-msg">Silakan tentukan layanan spesifik!</span>
+                    </div>
+
+                    <!-- Input Tanggal Booking (Date) -->
+                    <div class="form-group">
+                        <label for="bookingDate">Tanggal Kunjungan *</label>
+                        <input type="date" id="bookingDate" required>
+                        <span class="error-msg">Tanggal kunjungan wajib diisi!</span>
+                    </div>
+
+                    <!-- Input Waktu Booking (Time) -->
+                    <div class="form-group">
+                        <label for="bookingTime">Jam Pertemuan *</label>
+                        <input type="time" id="bookingTime" required>
+                        <span class="error-msg">Waktu kunjungan wajib diisi!</span>
+                    </div>
+
+                    <!-- Input Catatan Tambahan (Textarea) -->
+                    <div class="form-group form-group-full">
+                        <label for="bookingNotes">Permintaan Khusus / Catatan (Opsional)</label>
+                        <textarea id="bookingNotes" placeholder="Misal: preferensi stylist, kondisi alergi kulit, request musik tertentu, dll."></textarea>
+                    </div>
+                </div>
+
+                <!-- Tombol Simpan Transaksi -->
+                <div style="text-align: right;">
+                    <button type="submit" class="btn btn-primary" style="padding: 1rem 3rem;">Simpan Transaksi Booking</button>
+                </div>
+            </form>
+        </div>
+
+        <!-- Halaman / Bagian Daftar Transaksi (Indikator 6) -->
+        <section id="daftarTransaksiSection" style="padding-top: 2rem;">
+            <div class="section-header" style="margin-bottom: 2rem;">
+                <span class="section-subtitle">Daftar Booking Aktif</span>
+                <h2>Daftar Transaksi Anda</h2>
+                <p style="color: var(--text-muted); font-size: 0.95rem; margin-top: 0.3rem;">Daftar transaksi reservasi salon terdaftar secara real-time di browser Anda.</p>
+            </div>
+
+            <!-- Tabel Menampilkan Daftar Transaksi (Indikator 6) -->
+            <div class="table-container">
+                <table id="transactionTable">
+                    <thead>
+                        <tr>
+                            <th>No</th>
+                            <th>Nama Pelanggan</th>
+                            <th>Nama Transaksi (Layanan)</th>
+                            <th>Kategori</th>
+                            <th>Jumlah (Harga)</th>
+                            <th>Tanggal &amp; Waktu</th>
+                            <th>Status</th>
+                            <th>Aksi</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Diisi secara dinamis oleh JavaScript -->
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Pesan jika tabel kosong -->
+            <div class="empty-table-msg" id="emptyMsg">
+                <p>Belum ada data transaksi booking tersimpan. Silakan isi formulir di atas untuk membuat transaksi baru.</p>
+            </div>
+
+            <!-- Summary Total Transaksi (Inovasi Nilai Tambah Rubrik) -->
+            <div id="tableTotalSummary" style="margin-top: 1.5rem; text-align: right; background: #FFF; padding: 1.5rem; border-radius: 8px; border: 1px solid var(--border-color); display: none;">
+                <span style="font-size: 1rem; color: var(--text-muted); margin-right: 1.5rem;">Total Pemesanan: <strong id="totalBookingCount" style="color: var(--text-dark)">0</strong></span>
+                <span style="font-size: 1.2rem; font-weight: 700; color: var(--text-dark);">Total Estimasi Pembayaran: <span id="totalRevenue" style="color: var(--primary-color);">Rp 0</span></span>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col footer-about">
+                <h4>AZ Luxe Beauty</h4>
+                <p>Salon kecantikan premium yang menghadirkan perpaduan kenyamanan, kemewahan, dan hasil perawatan terbaik demi kecantikan alami Anda.</p>
+                <p>251011750102-Nor Azizah Humairoh.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Navigasi Cepat</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="transaksi.html">Booking Transaksi</a></li>
+                    <li><a href="profil.html">Profil &amp; Kontak</a></li>
+                    <li><a href="login.html">Login Pengguna</a></li>
+                </ul>
+            </div>
+            <div class="footer-col footer-contact">
+                <h4>Lokasi &amp; Kontak</h4>
+                <p><strong>Alamat:</strong> Jl. Raya Luxe Boulevard No. 45, Tangerang Selatan</p>
+                <p><strong>Telepon:</strong> +62 21 8888 9999</p>
+                <p><strong>WhatsApp:</strong> +62 812 3456 7890</p>
+                <p><strong>Jam Buka:</strong> 09.00 - 21.00 WIB (Setiap Hari)</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div>
+                UAS Pemrograman Web I &bull; Program Studi Sistem Informasi S-1 &bull; Universitas Pamulang
+            </div>
+            <div class="footer-bottom-links">
+                <a href="#">Kebijakan Privasi</a>
+                <a href="#">Syarat &amp; Ketentuan</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

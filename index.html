@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beranda - AZ Luxe Beauty | Salon Kecantikan Premium</title>
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Selamat datang di AZ Luxe Beauty, destinasi utama Anda untuk layanan salon kecantikan dan spa mewah. Nikmati perawatan rambut, kuku, pijat, dan makeup eksklusif.">
+    <meta name="keywords" content="salon kecantikan, AZ Luxe Beauty, potong rambut, manicure, pedicure, facial, makeup, spa premium">
+    <meta name="author" content="Nor Azizah Humairoh">
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header & Navigasi (Indikator 4 & 9) -->
+    <header id="mainHeader">
+        <div class="header-container">
+            <a href="index.html" class="logo-link" id="logoLink">
+                <!-- Logo Aplikasi menggunakan tag <img> (Indikator 3) -->
+                <img src="assets\Logoku.jpeg" alt="AZ Luxe Beauty Logo" class="logo-img" onerror="this.src='assets\Logoku.jpeg'">
+                <div class="logo-text">AZ Luxe <span>Beauty</span></div>
+            </a>
+            
+            <!-- Menu Navigasi dengan elemen Semantik (Indikator 4 & 9) -->
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="index.html" class="active">Beranda</a></li>
+                    <li><a href="transaksi.html">Transaksi</a></li>
+                    <li><a href="profil.html">Profil</a></li>
+                    <li><a href="login.html" class="nav-btn">Login</a></li>
+                </ul>
+            </nav>
+
+            <!-- Toggle Menu Responsif (Media Query controller) -->
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu Navigasi">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content (Indikator 9) -->
+    <main id="homeContent">
+        <!-- Hero Section -->
+        <section class="hero" id="heroSection">
+            <div class="hero-content">
+                <span class="hero-subtitle">Eksklusif &amp; Elegan</span>
+                <!-- Heading, Paragraf, dan Format Teks (Indikator 2) -->
+                <h1 class="hero-title">Temukan Pesona <em>Kecantikan Sejati</em> Anda di AZ Luxe Beauty</h1>
+                <p class="hero-desc">Kami menghadirkan pengalaman perawatan kecantikan kelas dunia yang disesuaikan khusus untuk Anda. Dari ujung rambut hingga ujung kaki, manjakan diri Anda dengan sentuhan ahli kami.</p>
+                <div class="hero-actions">
+                    <a href="transaksi.html" class="btn btn-primary">Booking Layanan Now</a>
+                    <a href="profil.html" class="btn btn-secondary">Pelajari Selengkapnya</a>
+                </div>
+            </div>
+            <div>
+                <!-- Menampilkan Gambar (Indikator 3) -->
+                <img src="assets/hero_salon.png" alt="AZ Luxe Beauty Interior" class="hero-img" onerror="this.src='https://placehold.co/480x520/121212/D4AF37?text=Luxury+Salon'">
+                <div class="hero">
+            </div>
+        </section>
+
+        <!-- Langkah Penggunaan Aplikasi / Booking Section (Indikator 2 & 5) -->
+        <section class="guide-section" id="bookingGuide" style="margin-bottom: 4rem;">
+            <div class="section-header">
+                <span class="section-subtitle">Bagaimana Cara Memesan?</span>
+                <h2 class="section-title">Langkah Mudah Menggunakan Layanan Kami</h2>
+            </div>
+            <div class="guide-container">
+                <!-- Penggunaan Ordered List <ol> (Indikator 5) -->
+                <ol class="guide-list">
+                    <li class="guide-item">
+                        <h3 class="guide-item-title">Pilih Layanan &amp; Kategori</h3>
+                        <p class="guide-item-desc">Telusuri layanan unggulan kami di halaman <strong>Profil</strong> dan tentukan kategori perawatan (Rambut, Kuku, Spa, atau Makeup) yang Anda butuhkan.</p>
+                    </li>
+                    <li class="guide-item">
+                        <h3 class="guide-item-title">Isi Formulir Transaksi</h3>
+                        <p class="guide-item-desc">Masuk ke halaman <strong>Transaksi</strong>, lengkapi formulir pendaftaran booking seperti Nama, No. Telepon, Tanggal, Jam, dan pilih menu layanan.</p>
+                    </li>
+                    <li class="guide-item">
+                        <h3 class="guide-item-title">Simpan &amp; Verifikasi Pemesanan</h3>
+                        <p class="guide-item-desc">Klik tombol <mark>Simpan</mark>. Pesanan Anda akan tersimpan secara otomatis dan masuk ke tabel <strong>Daftar Transaksi</strong> di bagian bawah halaman.</p>
+                    </li>
+                    <li class="guide-item">
+                        <h3 class="guide-item-title">Tunjukkan Bukti Booking</h3>
+                        <p class="guide-item-desc">Tiba di salon AZ Luxe Beauty sesuai tanggal &amp; waktu pilihan Anda, tunjukkan nama Anda ke resepsionis, dan nikmati pelayanan termewah kami.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+    <!-- Footer Elemen Semantik (Indikator 2 & 9) -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col footer-about">
+                <h4>AZ Luxe Beauty</h4>
+                <p>Salon kecantikan premium yang menghadirkan perpaduan kenyamanan, kemewahan, dan hasil perawatan terbaik demi kecantikan alami Anda.</p>
+                <p>&copy; 2026 AZ Luxe Beauty. All Rights Reserved &bull; Nor Azizah Humairoh.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Navigasi Cepat</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="transaksi.html">Booking Transaksi</a></li>
+                    <li><a href="profil.html">Profil &amp; Kontak</a></li>
+                    <li><a href="login.html">Login Pengguna</a></li>
+                </ul>
+            </div>
+            <div class="footer-col footer-contact">
+                <h4>Lokasi &amp; Kontak</h4>
+                <p><strong>Alamat:</strong> Jl. Raya Luxe Boulevard No. 45, Tangerang Selatan</p>
+                <p><strong>Telepon:</strong> +62 21 8888 9999</p>
+                <p><strong>WhatsApp:</strong> +62 812 3456 7890</p>
+                <p><strong>Jam Buka:</strong> 09.00 - 21.00 WIB (Setiap Hari)</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div>
+                UAS Pemrograman Web I &bull; Program Studi Sistem Informasi S-1 &bull; Universitas Pamulang
+            </div>
+            <div class="footer-bottom-links">
+                <a href="#">Kebijakan Privasi</a>
+                <a href="#">Syarat &amp; Ketentuan</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Link Script JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>
